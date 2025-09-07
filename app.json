@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "Memora",
+    "slug": "video-memory-app-dev1",
+    "version": "1.5.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#c5dfdf"
+    },
+    "ios": {
+      "buildNumber": "5",
+      "icon": "./assets/icon.png",
+      "supportsTablet": true,
+      "bundleIdentifier": "com.video.memory",
+      "infoPlist": {
+        "NSAllowsCellularAccess": true,
+        "NSAppTransportSecurity": { "NSAllowsArbitraryLoads": true },
+        "ITSAppUsesNonExemptEncryption": false,
+        "NSCameraUsageDescription": "This app uses the camera to record video responses.",
+        "NSMicrophoneUsageDescription": "This app uses the microphone to record audio with your video."
+      }
+    },
+    "android": {
+      "versionCode": 5,
+      "package": "com.video.memory",
+      "googleServicesFile": "./google-services.json",
+      "permissions": ["CAMERA","RECORD_AUDIO"],
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#c5dfdf"
+      }
+    },
+    "web": { "favicon": "./assets/favicon.png" },
+    "extra": {
+      "eas": { "projectId": "e024ff41-5e51-4d38-bd69-445ef1b27577" }
+    },
+    "plugins": ["expo-video","expo-notifications","expo-font","expo-secure-store"],
+    "owner": "video_memory_app"
+  }
+}
